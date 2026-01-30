@@ -1,0 +1,27 @@
+/* ... نفس التنسيقات السابقة مع إضافة ما يلي ... */
+@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap');
+:root { --bg-dark: #0b0f1a; --card-bg: #161e2e; --text-main: #f8fafc; --accent: #3b82f6; }
+body { background-color: var(--bg-dark); color: var(--text-main); font-family: 'Tajawal', sans-serif; margin: 0; padding: 20px; }
+.container { max-width: 1200px; margin: auto; display: flex; flex-direction: column; gap: 20px; }
+.main-box { background: var(--card-bg); border-radius: 20px; padding: 25px; border: 1px solid #1f2937; }
+.modal { position: fixed; inset: 0; background: rgba(0,0,0,0.9); display: none; align-items: center; justify-content: center; z-index: 1000; }
+.modal-content { background: var(--card-bg); padding: 40px; border-radius: 20px; text-align: center; border: 1px solid var(--accent); }
+.chart-container { height: 400px; }
+.small-chart { height: 300px; }
+.input-section { display: flex; gap: 10px; max-width: 600px; margin: 20px auto 0; }
+input { flex: 1; padding: 12px; border-radius: 10px; border: 1px solid #374151; background: #1f2937; color: white; }
+button { padding: 10px 20px; border-radius: 10px; border: none; background: var(--accent); color: white; cursor: pointer; font-weight: bold; }
+.finish-btn { width: 100%; margin-top: 20px; padding: 15px; background: linear-gradient(45deg, #f59e0b, #d97706); font-size: 1.1rem; }
+.hidden { display: none; }
+table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+th { padding: 15px; color: #9ca3af; border-bottom: 2px solid #1f2937; }
+td { padding: 12px; border-bottom: 1px solid #1f2937; text-align: center; }
+.btn-cell { font-size: 1.2rem; cursor: pointer; background: rgba(255,255,255,0.05); border: 1px solid #374151; border-radius: 8px; padding: 5px 12px; margin: 2px; transition: 0.2s; }
+.done { background: rgba(16, 185, 129, 0.2); color: #10b981; border-color: #10b981; }
+.failed { background: rgba(239, 68, 68, 0.2); color: #ef4444; border-color: #ef4444; }
+
+/* أزرار المسح الجديدة */
+.reset-controls { margin-top: 15px; display: flex; gap: 8px; align-items: center; justify-content: center; flex-wrap: wrap; }
+.reset-controls span { font-size: 0.9rem; color: #9ca3af; }
+.reset-controls button { background: #1f2937; color: #ef4444; font-size: 0.8rem; padding: 5px 10px; border: 1px solid #ef4444; }
+.reset-controls button:hover { background: #ef4444; color: white; }

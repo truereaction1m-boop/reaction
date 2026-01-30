@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Habit Tracker Pro - Ultimate Edition</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div id="monthModal" class="modal">
+        <div class="modal-content">
+            <h2>مرحباً بك! اختر الشهر للبدء</h2>
+            <select id="startMonthSelect"></select>
+            <button onclick="startSystem()">ابدأ رحلة الإنجاز</button>
+        </div>
+    </div>
+
+    <div class="container">
+        <header class="main-header">
+            <h1 id="currentMonthTitle">لوحة التحكم</h1>
+            <div class="input-section">
+                <input type="text" id="habitInput" placeholder="ما هي العادة الجديدة؟">
+                <button onclick="addHabit()">إضافة عادة</button>
+            </div>
+        </header>
+
+        <div class="chart-container main-box">
+            <canvas id="weeklyHabitChart"></canvas>
+        </div>
+
+        <div class="table-container main-box">
+            <table id="habitsTable">
+                <thead id="daysHeader"></thead>
+                <tbody id="habitsBody"></tbody>
+            </table>
+            <div id="finishBtnWrapper" class="hidden">
+                <button class="finish-btn" onclick="archiveWeek()">إنهاء الأسبوع وحفظ التقدم ✓</button>
+            </div>
+        </div>
+
+        <div class="summaries-grid">
+            <div class="summary-card main-box">
+                <h3>📊 ملخص الأسابيع (الشهر الحالي)</h3>
+                <div class="small-chart"><canvas id="monthSummaryChart"></canvas></div>
+                <div class="reset-controls">
+                    <span>تصفير:</span>
+                    <button onclick="resetSpecificWeek(0)">الأسبوع 1</button>
+                    <button onclick="resetSpecificWeek(1)">الأسبوع 2</button>
+                    <button onclick="resetSpecificWeek(2)">الأسبوع 3</button>
+                    <button onclick="resetSpecificWeek(3)">الأسبوع 4</button>
+                </div>
+            </div>
+            <div class="summary-card main-box">
+                <h3>🌍 ملخص العام (12 شهر)</h3>
+                <div class="small-chart"><canvas id="yearSummaryChart"></canvas></div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
